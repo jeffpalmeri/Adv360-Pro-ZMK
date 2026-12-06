@@ -56,12 +56,12 @@
           combo_testingRightHand {
               timeout-ms = <35>;
               key-positions = <42 43>; // Right hand middle row, middle+ring(t+n)
-              bindings = <&kp RS(C)>;
+              bindings = <&kp ESC>;
           };
           combo_testingRightLower {
               timeout-ms = <35>;
-              key-positions = <41 43>; // Right hand middle row, pointer+middle(h+n)
-              bindings = <&kp ESC>;
+              key-positions = <41 43>; // Right hand middle row, pointer+ring(h+n)
+              bindings = <&kp RS(C)>;
           };
           combo_i3_session { // this is a COMBO using a MACRO
               timeout-ms = <50>;
@@ -73,21 +73,21 @@
           //     key-positions = <0 1>;
           //     bindings = <&kp LS(A)>;
           // };
-          right_delete {
-              timeout-ms = <50>;
-              key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
-              bindings = <&kp BSPC>;
-          };
-          combo_escape2 {
-              timeout-ms = <50>;
-              key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
-              bindings = <&kp ESC>;
-          };
-          right_escape {
-              timeout-ms = <50>;
-              key-positions = <24 25>; // Right hand upper row, middle+ring(c+r) (Right hand equivalent of tmux leader)
-              bindings = <&kp ESC>;
-          };
+          // right_delete {
+          //     timeout-ms = <50>;
+          //     key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r) -- really annying, no good
+          //     bindings = <&kp BSPC>;
+          // };
+          // combo_escape2 {
+          //     timeout-ms = <50>;
+          //     key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r) -- really annying, no good
+          //     bindings = <&kp ESC>;
+          // };
+          // right_escape {
+          //     timeout-ms = <50>;
+          //     key-positions = <24 25>; // Right hand upper row, middle+ring(c+r) (Right hand equivalent of tmux leader) (also too annoying I think)
+          //     bindings = <&kp ESC>;
+          // };
           // letsseeifthisworks {
           //     timeout-ms = <50>;
           //     key-positions = <TEST>; // Right hand upper row, most left two keys (would press with ring+pinky)
