@@ -43,61 +43,21 @@
               key-positions = <16 17>;
               bindings = <&kp LC(B)>;
           };
-          combo_testing {
+          i3_workspace_layer_combo {
               timeout-ms = <30>;
               key-positions = <30 31>; // Left hand middle row, ring+middle(o+e)
               bindings = <&mo 4>;
           };
-          combo_left_esc {
-              timeout-ms = <35>;
-              key-positions = <30 32>; // Left hand middle row, ring+pointer(o+u)
-              bindings = <&kp ESC>;
-          };
-          combo_testingRightHand {
+          thisOneActuallyCouldBeUseful {
               timeout-ms = <35>;
               key-positions = <42 43>; // Right hand middle row, middle+ring(t+n)
               bindings = <&kp RS(C)>;
           };
-          combo_testingRightLower {
+          RH_combo_escape {
               timeout-ms = <35>;
               key-positions = <41 43>; // Right hand middle row, pointer+middle(h+n)
               bindings = <&kp ESC>;
           };
-          combo_i3_session { // this is a COMBO using a MACRO
-              timeout-ms = <50>;
-              key-positions = <0 1>;
-              bindings = <&zed_em_kay>;
-          };
-          // combo_sanity {
-          //     timeout-ms = <50>;
-          //     key-positions = <0 1>;
-          //     bindings = <&kp LS(A)>;
-          // };
-          right_delete {
-              timeout-ms = <50>;
-              key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
-              bindings = <&kp BSPC>;
-          };
-          combo_escape2 {
-              timeout-ms = <50>;
-              key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
-              bindings = <&kp ESC>;
-          };
-          right_escape {
-              timeout-ms = <50>;
-              key-positions = <24 25>; // Right hand upper row, middle+ring(c+r) (Right hand equivalent of tmux leader)
-              bindings = <&kp ESC>;
-          };
-          // letsseeifthisworks {
-          //     timeout-ms = <50>;
-          //     key-positions = <TEST>; // Right hand upper row, most left two keys (would press with ring+pinky)
-          //     bindings = <&kp LGUI &mo 1>;
-          // };
-          // letsseeifthisworks2 {
-          //     timeout-ms = <50>;
-          //     key-positions = <44 45>; // Left hand lower row, ring + middle (q+j)
-          //     bindings = <&kp LGUI &mo 1>;
-          // };
       };
 
       macros {

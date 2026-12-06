@@ -1,0 +1,47 @@
+right_delete { // annoying because "gr" happens in rolls a lot
+    timeout-ms = <50>;
+    key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
+    bindings = <&kp BSPC>;
+};
+combo_escape2 { // annoying because "gr" happens in rolls a lot
+    timeout-ms = <50>;
+    key-positions = <23 25>; // Right hand upper row, pointer+ring(g+r)
+    bindings = <&kp ESC>;
+};
+right_escape { // "cr" also happens in rolls a lot, no good
+    timeout-ms = <50>;
+    key-positions = <24 25>; // Right hand upper row, middle+ring(c+r) (Right hand equivalent of tmux leader)
+    bindings = <&kp ESC>;
+};
+// I think this next one was just a proof of concept
+combo_i3_session { // this is a COMBO using a MACRO
+    timeout-ms = <50>;
+    key-positions = <0 1>;
+    bindings = <&zed_em_kay>;
+};
+// thisOneActuallyCouldBeUseful {
+//   timeout-ms = <35>;
+//   key-positions = <42 43>; // Right hand middle row, middle+ring(t+n)
+//   bindings = <&kp RS(C)>;
+// };
+combo_left_esc { // not really using this, either doing right hand combo for escape or normal left thumb
+    timeout-ms = <35>;
+    key-positions = <30 32>; // Left hand middle row, ring+pointer(o+u)
+    bindings = <&kp ESC>;
+};
+// combo_sanity {
+//     timeout-ms = <50>;
+//     key-positions = <0 1>;
+//     bindings = <&kp LS(A)>;
+// };
+// I don't know if the next two ever worked
+// letsseeifthisworks {
+//     timeout-ms = <50>;
+//     key-positions = <TEST>; // Right hand upper row, most left two keys (would press with ring+pinky)
+//     bindings = <&kp LGUI &mo 1>;
+// };
+// letsseeifthisworks2 {
+//     timeout-ms = <50>;
+//     key-positions = <44 45>; // Left hand lower row, ring + middle (q+j)
+//     bindings = <&kp LGUI &mo 1>;
+// };
